@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "finfixture"
+version = "0.1.0"
+description = "Reproducible synthetic bank transaction fixtures and integrity checks"
+requires-python = ">=3.11"
+license = {text = "Apache-2.0"}
+readme = "README.md"
+dependencies = []
+classifiers = ["Programming Language :: Python :: 3", "Topic :: Software Development :: Testing"]
+
+[project.scripts]
+finfixture = "finfixture.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["finfixture*"]

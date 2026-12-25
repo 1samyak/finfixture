@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "synthetic": true,
+  "currency": "INR",
+  "opening_minor": 500000,
+  "expected_closing_minor": 460000,
+  "postings": [
+    {
+      "id": "T1",
+      "date": "2026-01-01",
+      "kind": "debit",
+      "amount_minor": 25000,
+      "narrative": "Synthetic shop",
+      "ref": null
+    },
+    {
+      "id": "T1",
+      "date": "2026-01-01",
+      "kind": "debit",
+      "amount_minor": 25000,
+      "narrative": "Synthetic shop",
+      "ref": null
+    },
+    {
+      "id": "T2",
+      "date": "2026-01-01",
+      "kind": "debit",
+      "amount_minor": 25000,
+      "narrative": "Synthetic shop",
+      "ref": null
+    },
+    {
+      "id": "R1",
+      "date": "2026-01-02",
+      "kind": "refund",
+      "amount_minor": 10000,
+      "narrative": "Synthetic refund",
+      "ref": "T1"
+    }
+  ]
+}
